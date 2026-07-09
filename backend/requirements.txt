@@ -1,0 +1,25 @@
+# Core FastAPI
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.0
+python-dotenv==1.0.0
+
+# LangChain Core
+langchain==0.1.0
+langchain-core==0.1.10
+langchain-community==0.0.13
+
+# LangGraph (updated version)
+langgraph>=0.0.1
+
+# Google Gemini (MedGemma)
+langchain-google-genai==0.0.5
+google-generativeai==0.3.2
+
+# OpenAI (optional)
+langchain-openai==0.0.5
+
+# Additional
+requests==2.31.0
+httpx==0.25.2
